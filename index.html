@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 6 months of reconnection ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts">
+    <span class="floating-heart">❤️</span>
+    <span class="floating-heart">❤️</span>
+    <span class="floating-heart">❤️</span>
+    <span class="floating-heart">❤️</span>
+    <span class="floating-heart">❤️</span>
+    <span class="floating-heart">❤️</span>
+    <span class="floating-heart">❤️</span>
+    <span class="floating-heart">❤️</span>
+  </div>
+  <audio id="background-music" src="music.mp3" preload="auto" loop></audio>
+  <div class="page-shell">
+    <header class="hero center">
+      <h1>I love you ❤️</h1>
+      <p>A small website I made for you to celebrate our journey together and another milostone for us.</p>
+    </header>
+
+    <div id="auth-overlay" class="overlay">
+      <div id="login" class="card center">
+        <h2>Enter Your Name & Password</h2>
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="password" id="password" placeholder="Password">
+        <button onclick="login()">Enter</button>
+      </div>
+
+      <div id="choose" class="hidden card center">
+        <h2>What would you like to see first? 💕</h2>
+        <button onclick="choosePage('gallery')">Gallery</button>
+        <button onclick="choosePage('letter')">My Letter</button>
+        <button onclick="choosePage('hearts')">Our Plans</button>
+      </div>
+    </div>
+
+    <nav class="hidden nav-bar" id="nav">
+      <button onclick="showChoose()">Back</button>
+      <button onclick="showPage('gallery')">Gallery</button>
+      <button onclick="showPage('letter')">Letter</button>
+      <button onclick="showPage('hearts')">Plans</button>
+    </nav>
+
+    <main>
+      <section id="gallery" class="hidden page-section">
+        <h2 class="title">Gallery 📸</h2>
+        <div class="category-menu">
+          <div class="category-card" onclick="selectCategory('scrunchiees', this)">
+            <h3>Scrunchiees</h3>
+            <p>My little princess cheals</p>
+          </div>
+          <div class="category-card" onclick="selectCategory('cutie', this)">
+            <h3>Cutie Babi</h3>
+            <p>Fluffy babi</p>
+          </div>
+          <div class="category-card" onclick="selectCategory('pretty', this)">
+            <h3>Pretty Labooon</h3>
+            <p>Yummy iwog</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="scrunchiees" class="hidden page-section">
+        <h2 class="title">Scrunchiees 📸</h2>
+        <p class="photo-note">Use the arrows to browse her memories.</p>
+        <div class="photo-viewer">
+          <div class="photo-card">
+            <button class="arrow arrow-left" onclick="changePhoto('scrunchiees', -1)" aria-label="Previous photo"></button>
+            <img id="photo-display" src="photo1.jpg" alt="Scrunchiee 1">
+            <button class="arrow arrow-right" onclick="changePhoto('scrunchiees', 1)" aria-label="Next photo"></button>
+            <p id="photo-caption">Memory 1 ❤️</p>
+            <div id="photo-index" class="photo-index">1 / 11</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cutie" class="hidden page-section">
+        <h2 class="title">Cutie Babi 💖</h2>
+        <p class="photo-note">Use the arrows to browse her memories.</p>
+        <div class="photo-viewer">
+          <div class="photo-card">
+            <button class="arrow arrow-left" onclick="changePhoto('cutie', -1)" aria-label="Previous photo"></button>
+            <img id="cutie-photo-display" src="photocat1.jpg" alt="Cutie 1">
+            <button class="arrow arrow-right" onclick="changePhoto('cutie', 1)" aria-label="Next photo"></button>
+            <p id="cutie-photo-caption">Memory 1 ❤️</p>
+            <div id="cutie-photo-index" class="photo-index">1 / 11</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="pretty" class="hidden page-section">
+        <h2 class="title">Pretty Labooon 🌟</h2>
+        <p class="photo-note">Use the arrows to browse her memories.</p>
+        <div class="photo-viewer">
+          <div class="photo-card">
+            <button class="arrow arrow-left" onclick="changePhoto('pretty', -1)" aria-label="Previous photo"></button>
+            <img id="pretty-photo-display" src="pretty1.jpg" alt="Pretty 1">
+            <button class="arrow arrow-right" onclick="changePhoto('pretty', 1)" aria-label="Next photo"></button>
+            <p id="pretty-photo-caption">Memory 1 ❤️</p>
+            <div id="pretty-photo-index" class="photo-index">1 / 10</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="letter" class="hidden page-section">
+        <div class="letter">
+          <h2>My Letter to You 💌</h2>
+          <p>
+            Hi my love,<br><br>
+            I made this website for you to celebrate our 6 months of being together, but not only as a couple but as 2 souls finally reconnected again after 1 year of being apart. 
+            I know we had our ups and downs, along with our tampuhans but also the bad days ahead of us, nevertheless I am so grateful for every moment we shared together, for every laugh, every hug, every kiss, 
+            and every late night talks up to the binge watching of our favorite shows or movies. You are the most amazing person I have ever met and I feel so lucky to have you in my life again. You make me a better person and you inspire me to be the best version of myself, and to continue to grow as a person. 
+            I love you more than words can express and I can't wait to see what the future holds for us. Thank you for being my partner, my best friend, and my everything. I love you so much Chealsey Louise Laxamana ❤️
+            You are my purpose and my life, so let's continue on making memories together, and I can't wait to start our forever together my love.
+
+            I also want to say how thankful I am for you and for all the time and effort you pour out into our relationship, 
+            and I appreciate you so much my love, despite he busy schedule you always make time for us, and I am so grateful for that. 
+            I know that we will have more challenges ahead of us, but I am confident that we can overcome them together, as long as we have each other.
+            thank you for letting me love you and be part of your life again my love, and I promise to always cherish and love you with all my heart. again happy 6 months of being together, and I can't wait for many more months and years to come with you my love.
+        
+            <br><br>
+            I love you always ❤️
+          </p>
+        </div>
+      </section>
+
+      <section id="hearts" class="hidden page-section center">
+        <div class="hearts">
+          <div class="heart" onclick="reveal(0)">❤️</div>
+          <div class="heart" onclick="reveal(1)">❤️</div>
+          <div class="heart" onclick="reveal(2)">❤️</div>
+        </div>
+        <div class="message" id="message"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      Made with love and a little extra sparkle ✨
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
